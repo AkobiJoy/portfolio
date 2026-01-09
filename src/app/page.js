@@ -1,3 +1,6 @@
+
+"use client"
+
 import About from "@/components/About";
 import Experince from "@/components/Experince";
 import Hero from "@/components/Hero";
@@ -22,7 +25,7 @@ import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
-const page = () => {
+const Page = () => {
   return (
     <div
       // commented out h-screen
@@ -116,4 +119,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Page;

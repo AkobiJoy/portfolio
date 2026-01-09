@@ -50,7 +50,7 @@ const Hero = () => {
             <button className="heroButton">About</button>
           </Link>
           <Link href="#experince">
-            <button className="heroButton">Experince</button>
+            <button className="heroButton">Experience</button>
           </Link>
           <Link href={"#skills"}>
             <button className="heroButton">Skills</button>

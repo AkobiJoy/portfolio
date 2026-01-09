@@ -493,6 +493,7 @@ const Contact = () => {
             <p className="text-black dark:text-white">
               📧 joyeugene3@gmail.com
             </p>
+            
           </div>
         </div>
       </div>
