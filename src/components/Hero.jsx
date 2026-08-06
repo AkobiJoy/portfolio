@@ -9,11 +9,8 @@ const Hero = () => {
     /* Config */
     words: [
       "HI There!",
-      "The name is JOY CHINONYEREM AKOBI",
-      "I am a frontend developer",
-      // "A full-stack developer!",
-      "A Real Estate Consultant!",
-      "An Enthusiastic Fashion Entreprenuer!",
+      "My Name Is JOY CHINONYEREM AKOBI",
+      "I love to build amazing web applications!",
     ],
     loop: true,
     delaySpeed: 2000,
@@ -27,7 +24,7 @@ const Hero = () => {
       <BackgroundCircles />
       <div className="max-w-7xl mx-auto">
         <Image
-          // src="/about.png"
+
           src="/joy1.jpeg"
           alt="A description of the image"
           width={1000}
@@ -67,29 +64,6 @@ const Hero = () => {
   );
 };
 
+
 export default Hero;
 
-// //function declearation
-// function checkObi() {
-//   let obi = true;
-
-//   return obi;
-// }
-
-// //function expression
-// const checkobi2 = function () {
-
-// }
-
-// //arrow function
-// const checkObi3 = () => {
-
-// }
-
-// let valueObi = checkObi();
-
-// const a = 2;
-
-// a = 3;
-
-// console.log(a);

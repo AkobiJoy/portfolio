@@ -1,274 +1,3 @@
-// "use client";
-// import React, { useState } from "react";
-
-// const Contact = () => {
-//   const [formData, setFormData] = useState({
-//     name: "",
-//     email: "",
-//     message: "",
-//   });
-
-//   const [status, setStatus] = useState("");
-
-//   const handleChange = (e) => {
-//     setFormData((prev) => ({
-//       ...prev,
-//       [e.target.name]: e.target.value,
-//     }));
-//   };
-
-//   const handleSubmit = async (e) => {
-//     e.preventDefault();
-//     setStatus("Sending...");
-
-//     const res = await fetch("/api/contact", {
-//       method: "POST",
-//       body: JSON.stringify(formData),
-//     });
-
-//     if (res.ok) {
-//       setStatus("Message sent successfully ✅");
-//       setFormData({ name: "", email: "", message: "" });
-//     } else {
-//       setStatus("Failed to send message ❌");
-//     }
-//   };
-
-//   return (
-//     <section className=" text-white py-20 px-6 md:px-16" id="contact">
-//       <h2 className="text-4xl font-bold mb-10 text-center uppercase">Contact Me</h2>
-
-//       <div className="grid md:grid-cols-2 gap-12">
-//         {/* Contact Form */}
-//         <form onSubmit={handleSubmit} className="space-y-6">
-//           <input
-//             type="text"
-//             name="name"
-//             value={formData.name}
-//             onChange={handleChange}
-//             placeholder="Your Name"
-//             required
-//             className="w-full p-4 rounded-xl bg-white/10 placeholder:text-gray-400 focus:outline-none"
-//           />
-//           <input
-//             type="email"
-//             name="email"
-//             value={formData.email}
-//             onChange={handleChange}
-//             placeholder="Your Email"
-//             required
-//             className="w-full p-4 rounded-xl bg-white/10 placeholder:text-gray-400 focus:outline-none"
-//           />
-//           <textarea
-//             name="message"
-//             value={formData.message}
-//             onChange={handleChange}
-//             placeholder="Your Message"
-//             required
-//             className="w-full p-4 h-40 rounded-xl bg-white/10 placeholder:text-gray-400 focus:outline-none"
-//           />
-//           <button
-//             type="submit"
-//             className="w-full bg-orange-500 hover:bg-orange-600 py-3 rounded-xl font-semibold"
-//           >
-//             Send Message
-//           </button>
-//           <p className="text-sm text-center">{status}</p>
-//         </form>
-
-//         {/* Contact Info */}
-//         <div className="space-y-6">
-//           <div>
-//             <h3 className="text-xl font-bold mb-2">Phone & WhatsApp</h3>
-//             <p>📞 +234 905 655 6827</p>
-//             <a
-//               href="https://wa.me/2349020068522"
-//               className="text-orange-400 hover:underline block mt-1"
-//               target="_blank"
-//             >
-//               Message on WhatsApp
-//             </a>
-//           </div>
-
-//           <div>
-//             <h3 className="text-xl font-bold mb-2">Social Media</h3>
-//             <ul className="space-y-2">
-//               <li>
-//                 <a href="https://twitter.com/yourhandle" className="hover:underline text-gray-300" target="_blank">Twitter</a>
-//               </li>
-//               <li>
-//                 <a href="https://instagram.com/yourhandle" className="hover:underline text-gray-300" target="_blank">Instagram</a>
-//               </li>
-//               <li>
-//                 <a href="https://linkedin.com/in/yourhandle" className="hover:underline text-gray-300" target="_blank">LinkedIn</a>
-//               </li>
-//             </ul>
-//           </div>
-
-//           <div>
-//             <h3 className="text-xl font-bold mb-2">Email</h3>
-//             <p>📧 joyeugene3@gmail.com</p>
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// };
-
-// export default Contact;
-
-// "use client";
-// import React, { useState } from "react";
-// import Image from "next/image";
-
-// const Contact = () => {
-//   const [formData, setFormData] = useState({
-//     name: "",
-//     email: "",
-//     message: "",
-//   });
-
-//   const [status, setStatus] = useState("");
-
-//   const handleChange = (e) => {
-//     setFormData((prev) => ({
-//       ...prev,
-//       [e.target.name]: e.target.value,
-//     }));
-//   };
-
-//   const handleSubmit = async (e) => {
-//     e.preventDefault();
-//     setStatus("Sending...");
-
-//     const res = await fetch("/api/contact", {
-//       method: "POST",
-//       body: JSON.stringify(formData),
-//     });
-
-//     if (res.ok) {
-//       setStatus("Message sent successfully ✅");
-//       setFormData({ name: "", email: "", message: "" });
-//     } else {
-//       setStatus("Failed to send message ❌");
-//     }
-//   };
-
-//   return (
-//     <section className="text-white py-20 px-6 md:px-16" id="contact">
-//       <h2 className="text-4xl font-bold mb-10 text-center uppercase">Contact Me</h2>
-
-//       <div className="flex flex-col lg:flex-row gap-12 justify-center items-center">
-
-//       <div className="hidden lg:block">
-//   <Image
-//     src="/joy1.jpeg"
-//     alt="Joy's portrait"
-//     width={400}
-//     height={400}
-//     className="rounded-xl object-cover"
-//   />
-// </div>
-
-//         {/* Contact Form */}
-//         <form
-//           onSubmit={handleSubmit}
-//           className="bg-white/10 p-8 rounded-xl shadow-lg space-y-6 w-full max-w-lg"
-//         >
-//           <input
-//             type="text"
-//             name="name"
-//             value={formData.name}
-//             onChange={handleChange}
-//             placeholder="Your Name"
-//             required
-//             className="w-full p-4 rounded-xl bg-white/20 placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
-//           />
-//           <input
-//             type="email"
-//             name="email"
-//             value={formData.email}
-//             onChange={handleChange}
-//             placeholder="Your Email"
-//             required
-//             className="w-full p-4 rounded-xl bg-white/20 placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
-//           />
-//           <textarea
-//             name="message"
-//             value={formData.message}
-//             onChange={handleChange}
-//             placeholder="Your Message"
-//             required
-//             className="w-full p-4 h-40 rounded-xl bg-white/20 placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
-//           />
-//           <button
-//             type="submit"
-//             className="w-full bg-orange-500 hover:bg-orange-600 py-3 rounded-xl font-semibold text-white"
-//           >
-//             Send Message
-//           </button>
-//           <p className="text-sm text-center mt-4">{status}</p>
-//         </form>
-
-//         {/* Contact Info */}
-//         <div className="bg-white/10 p-8 rounded-xl shadow-lg space-y-6 w-full max-w-lg">
-//           <div>
-//             <h3 className="text-xl font-semibold mb-2 text-orange-400">Phone & WhatsApp</h3>
-//             <p>📞 +234 905 655 6827</p>
-//             <a
-//               href="https://wa.me/2349020068522"
-//               className="text-orange-400 hover:underline block mt-1"
-//               target="_blank"
-//             >
-//               Message on WhatsApp
-//             </a>
-//           </div>
-
-//           <div>
-//             <h3 className="text-xl font-semibold mb-2 text-orange-400">Social Media</h3>
-//             <ul className="space-y-2">
-//               <li>
-//                 <a
-//                   href="https://twitter.com/yourhandle"
-//                   className="hover:underline text-gray-300"
-//                   target="_blank"
-//                 >
-//                   Twitter
-//                 </a>
-//               </li>
-//               <li>
-//                 <a
-//                   href="https://instagram.com/yourhandle"
-//                   className="hover:underline text-gray-300"
-//                   target="_blank"
-//                 >
-//                   Instagram
-//                 </a>
-//               </li>
-//               <li>
-//                 <a
-//                   href="https://linkedin.com/in/yourhandle"
-//                   className="hover:underline text-gray-300"
-//                   target="_blank"
-//                 >
-//                   LinkedIn
-//                 </a>
-//               </li>
-//             </ul>
-//           </div>
-
-//           <div>
-//             <h3 className="text-xl font-semibold mb-2 text-orange-400">Email</h3>
-//             <p>📧 joyeugene3@gmail.com</p>
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// };
-
-// export default Contact;
-
 "use client";
 import React, { useState } from "react";
 import { SocialIcon } from "react-social-icons";
@@ -308,29 +37,31 @@ const Contact = () => {
 
   const socials = [
     {
-      name: "Instagram",
-      url: "https://www.instagram.com/nonyesfashion/profilecard/?igsh=MWZpNWtlc3h4N224Nw==",
-      color: "text-pink-600",
-    },
-    {
-      name: "Twitter",
-      url: "https://twitter.com/nonyesfashion",
-      color: "text-blue-400",
-    },
-    {
-      name: "LinkedIn",
-      url: "https://linkedin.com/in/nonyesfashion",
-      color: "text-blue-600",
-    },
-    {
-      name: "Facebook",
-      url: "https://facebook.com/nonyesfashion",
+      name: "Whatsapp",
+      url: "https://api.whatsapp.com/send/?phone=2349020068522&text&type=phone_number&app_absent=0",
       color: "text-blue-700",
     },
     {
-      name: "YouTube",
-      url: "https://www.youtube.com/@nonyesfashion",
-      color: "text-red-600",
+      name: "LinkedIn",
+      url: "https://www.linkedin.com/in/akobi-joy-0b65b923a/",
+      color: "text-blue-600",
+    },
+
+    {
+      name: "Instagram",
+      url: "https://www.instagram.com/dev_joyakobi/?hl=en",
+      color: "text-pink-600",
+    },
+    {
+      name: "Tiktok",
+      url: "https://www.tiktok.com/@joy.eugene6",
+      color: "text-blue-400",
+    },
+
+    {
+      name: "Facebook",
+      url: "https://www.facebook.com/itsmhiz.jae/",
+      color: "text-blue-700",
     },
   ];
 
@@ -342,19 +73,33 @@ const Contact = () => {
       <h1 className=" buttom-20 uppercase tracking-[20px] text-gray-500 text-4xl text-center mb-16 font-bold">
         CONTACT ME
       </h1>
-      {/* <h2
-        className="text-4xl md:text-5xl font-extrabold text-center mb-16 tracking-wide uppercase text-white
-       text-transparent bg-clip-text"
-      >
-        CONTACT ME
-      </h2> */}
-      {/* <h1 className="text-white text-center font-bold text-4xl py-20">contact me</h1> */}
+
+      <div className="text-center pb-16">
+        {/* <p className="uppercase tracking-[0.35em] text-[#53FFAA] text-sm font-semibold">
+    Contact
+  </p> */}
+
+        <h2 className="mt-3 text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white">
+          Let's Build Something Great Together
+        </h2>
+
+        <p className="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-400 leading-relaxed">
+          Have a project, freelance opportunity, or frontend role? I'd love to
+          hear from you. Feel free to reach out and let's discuss how we can
+          work together.
+        </p>
+      </div>
+
       <div className="max-w-6xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden grid md:grid-cols-2">
         {/* Form Section */}
-        <div className="bg-[#f7f9fc] p-10">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Send Me a Message
-          </h2>
+        <div className="bg-gray-50 p-10">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Let's Talk</h2>
+
+          <p className="text-gray-600 mb-8 leading-relaxed">
+            Fill out the form below and I'll get back to you as soon as
+            possible.
+          </p>
+
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
               <label className="text-sm font-medium block mb-1">
@@ -365,7 +110,7 @@ const Contact = () => {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="Enter your name"
+                placeholder="John Doe"
                 required
                 className="w-full p-3 rounded-lg border dark:bg-white  border-gray-300 focus:outline-none "
               />
@@ -379,7 +124,7 @@ const Contact = () => {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="Enter your email"
+                placeholder="john@example.com"
                 required
                 className="w-full p-3 rounded-lg border dark:bg-white  border-gray-300 focus:outline-none "
               />
@@ -392,7 +137,7 @@ const Contact = () => {
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Type your message"
+                placeholder="Tell me about your project..."
                 required
                 className="w-full p-3 h-36 rounded-lg border dark:bg-white  border-gray-300 focus:outline-none "
               />
@@ -401,7 +146,7 @@ const Contact = () => {
               type="submit"
               className="w-full bg-gray-800 hover:bg-gray-900 text-white font-semibold py-3 rounded-lg transition duration-300 outline-none"
             >
-              Send Message
+              Send Message →
             </button>
             <p className="text-sm text-center mt-2">{status}</p>
           </form>
@@ -409,61 +154,49 @@ const Contact = () => {
 
         {/* Contact Info Section */}
         <div className="bg-white dark:bg-neutral-900 text-white p-10 flex flex-col justify-between">
-          <div>
-            <h3 className="text-xl font-bold mb-3 text-black dark:text-white">Phone & WhatsApp</h3>
-            <p className="mb-2 text-black dark:text-white">📞 +234 905 655 6827</p>
-            <a
-              href="https://wa.me/2349020068522"
-              target="_blank"
-              className="text-green-400 hover:underline"
-            >
-              Message on WhatsApp
-            </a>
+          {/* <div className="mb-8 rounded-xl bg-[#53FFAA]/10 border border-[#53FFAA]/20 p-5">
+    <div className="flex items-center gap-2">
+      <span className="w-3 h-3 rounded-full bg-[#53FFAA] animate-pulse"></span>
+
+      <h3 className="text-lg font-bold text-[#53FFAA]">
+        Open to Opportunities
+      </h3>
+    </div>
+
+    <p className="mt-3 text-gray-700 dark:text-gray-300 leading-relaxed">
+      Open to Frontend Developer roles, freelance projects, and collaborations.
+      If you're building something exciting, I'd love to hear from you.
+    </p>
+  </div> */}
+
+          <div className="mb-8">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 text-green-700 font-medium">
+              <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+              Available for Opportunities
+            </span>
+
+            <p className="text-sm text-gray-500 mt-4">
+              Usually responds within 24 hours.
+            </p>
           </div>
 
-          {/* <div className="mt-10">
-            <h3 className="text-xl font-bold mb-3">Social Media</h3>
-            <ul className="space-y-2">
-            <div className="flex items-center ">
-                <SocialIcon
-                     url="https://www.facebook.com/share/1Dev9MqamV/?mibextid=LQQJ4d"
-                   fgColor="gray "
-                   bgColor="transparent"
-                   style={{ width: 40, height: 40 }} // Adjust size here
-                />
-                <span className="text-sm text-blue-600">Facebook</span>
-              </div>
-              <div className="flex items-center ">
-                <SocialIcon
-                   url="https://youtube.com/@mhizjae1184?si=g0EIKR46ceaqh0bL"
-                   fgColor="gray "
-                   bgColor="transparent"
-                   style={{ width: 40, height: 40 }} // Adjust size here
-                />
-                <span className="text-sm text-red-600">Youtube</span>
-              </div>
+          <div>
+            <h3 className="text-xl font-bold mb-2 text-black dark:text-white">
+              Get In Touch
+            </h3>
 
-              <div className="flex items-center ">
-                <SocialIcon
-                  url="https://www.instagram.com/nonyesfashion/profilecard/?igsh=MWZpNWtlc3h4N224Nw=="
-                  fgColor="gray"
-                  bgColor="transparent"
-                  style={{ width: 40, height: 40 }}
-                />
-                <span className="text-sm text-pink-600">Instagram</span>
-              </div>
+            <p className="text-black dark:text-white my-3">
+              📞 +234 905 655 6827
+            </p>
 
-              <div className="flex items-center ">
-                <SocialIcon
-                   url="https://www.linkedin.com/in/akobi-joy-0b65b923a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
-                   fgColor="gray "
-                   bgColor="transparent"
-                   style={{ width: 40, height: 40 }} // Adjust size here
-                />
-                <span className="text-sm text-sky-600">LinkedIn</span>
-              </div>
-            </ul>
-          </div> */}
+            {/* <a
+              href="https://wa.me/2349020068522"
+              className="inline-flex text-[#53FFAA] hover:underline my-2"
+            >
+              Chat on WhatsApp →
+            </a> */}
+          </div>
+
           <div className="space-y-4">
             {socials.map((social, index) => (
               <a
@@ -471,8 +204,22 @@ const Contact = () => {
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:underline"
-                // className={`flex items-center gap-2 text-sm ${social.color} border-b border-transparent hover:border-current w-max`}
+                // className="flex items-center gap-2 hover:underline"
+                className="
+group
+flex
+items-center
+gap-4
+rounded-xl
+border
+border-gray-200
+dark:border-neutral-700
+p-3
+hover:border-[#53FFAA]
+hover:bg-[#53FFAA]/5
+transition-all
+duration-300
+"
               >
                 <SocialIcon
                   url={social.url}
@@ -480,8 +227,18 @@ const Contact = () => {
                   bgColor="transparent"
                   style={{ width: 40, height: 40 }}
                 />
-                <span className={`text-sm ${social.color}`}>{social.name}</span>
-                {/* <span>{social.name}</span> */}
+                {/* <span className={`text-sm ${social.color}`}>{social.name}</span> */}
+                <span
+                  className="
+text-gray-700
+dark:text-gray-300
+font-medium
+group-hover:text-[#53FFAA]
+transition-colors
+"
+                >
+                  {social.name}
+                </span>
               </a>
             ))}
           </div>
@@ -490,9 +247,13 @@ const Contact = () => {
             <h3 className="text-xl font-bold mb-3 text-black dark:text-white">
               Email
             </h3>
-            <p className="text-black dark:text-white">
-              📧 joyeugene3@gmail.com
-            </p>
+
+            <a
+              href="mailto:joyeugene3@gmail.com"
+              className="text-[#53FFAA] hover:underline"
+            >
+              joyeugene3@gmail.com
+            </a>
           </div>
         </div>
       </div>

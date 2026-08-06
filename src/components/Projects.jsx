@@ -2,34 +2,54 @@
 import React from "react";
 import { motion } from "framer-motion"; 
 const projects = [
-  {
-    name: "Egoras",
-    image: "/Egoras.png",
-    link: "https://dhive.com/",
-    description:
-      "A blockchain-based marketplace platform for microloans and decentralized finance.",
-  },
+  // {
+  //   name: "Egoras",
+  //   image: "/Egoras.png",
+  //   link: "https://dhive.com/",
+  //   description:
+  //     "A blockchain-based marketplace platform for microloans and decentralized finance.",
+  // },
   {
     name: "Flexspacez",
     image: "/flexspacez.png",
-    link: "https://flexspacez.com",
+    link: "https://flexspacez.com/",
     description:
       "A platform for booking rentable spaces like kitchens, offices, and event venues.",
+       tech: ["Php", "Bootstrap", "React"],
   },
   {
-    name: "Loctech Project",
-    image: "/loctech.png",
-    link: "https://loctech.ng",
+    name: "My Loctech Project",
+    image: "/loctech.jpg",
+    link: "https://nadvice-generator.netlify.app/",
     description:
-      "Tech academy offering training in software, cybersecurity, and networking.",
+      "A simple advice generator app built with React.",
+    tech: ["React", "JavaScript", "tailwind css", "vite"],
   },
   {
     name: "Dhive",
     image: "/Dhive.png",
-    link: "https://dhive.com/portfolio",
+    link: "https://dhive.org/",
     description: "Stay tuned for upcoming projects and exciting innovations!",
+    tech: ["React", "typescript", "tailwind css", "vite"],
+  },
+
+
+  {
+    name: "CubeChat",
+    image: "/cubechat.jpg",
+    link: "https://dhive.org/",
+    description: "Communication without location.!",
+    featured: true, 
+    tech: ["Vite", "Tailwind", "React"], 
   },
 ];
+
+
+
+
+
+
+
 
 const Projects = () => {
   return (
@@ -68,6 +88,13 @@ const Projects = () => {
               </h3>
               <p className="text-sm text-gray-300 leading-relaxed">
                 {project.description}
+              </p>
+
+              <p className="text-sm text-gray-300 leading-relaxed">
+                {project.tech && project.tech.length > 0 && (
+                  <span className="font-semibold">Tech Stack: </span>
+                )}
+                {project.tech && project.tech.length > 0 && project.tech.join(", ")}
               </p>
             </div>
           </motion.a>

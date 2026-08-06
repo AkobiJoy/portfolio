@@ -5,27 +5,15 @@ import Navbar from "@/components/Navbar";
 import React from "react";
 import Link from "next/link";
 import { FaArrowUp } from "react-icons/fa";
-import Skills from "@/components/Skills";
-import Skill from "@/components/SkillHtml";
-import Skillg from "@/components/SkillGit";
-import SkillCss from "@/components/SkillCss";
-import SkillHtml from "@/components/SkillHtml";
-import SkillGit from "@/components/SkillGit";
-import SkillVersel from "@/components/SkillVersel";
-import SkillNext from "@/components/SkillNext";
-import SkillMongo from "@/components/SkillMongo";
-import SkillJs from "@/components/SkillJs";
-import SkillTailwind from "@/components/SkillTailwind";
-import SkillVscode from "@/components/SkillVcode";
-import SkillReact from "@/components/SkillReact";
-import Projects from "@/components/Projects";
+
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Skills from "@/components/Skills";
+
 
 const page = () => {
   return (
     <div
-      // commented out h-screen
       className="dark:bg-black, dark:text-white text-white  snap-y snap-mandatory
     overflow-scroll z-0"
     >
@@ -46,37 +34,63 @@ const page = () => {
         <Experince />
       </section>
 
-      {/* <section id='skills' className='snap-start  h-screen items-center px-[1rem] flex flex-col pt-32'> */}
-      <section
-        id="skills"
-        className="snap-center py-16 px-[1rem] items-center flex flex-col h-[89.8vh] mt-[12rem] lg:mt-0 lg:mb-7
-        lg:py-0 lg:pt-[12rem]"
-      >
-        {/* <h3 className='uppercase tracking-[20px] text-gray-500 text-base md:text-2xl '>Skills</h3> */}
-        <h1 className="bottom-28 uppercase tracking-[20px] text-gray-500 text-4xl text-center mb-[7rem] font-bold">
-          Skills
-        </h1>
+    
 
-        <h3 className=" uppercase tracking-[1px] text-gray-500 text-[12px] md:text-2xl mb-4">
-          Hover over a skill for proficiency
-        </h3>
-        <div className="grid grid-cols-3 md:grid-cols-10 lg:grid-cols-7 pt-5 gap-3 md:gap-5 md:pl-[6rem]">
-          <SkillCss />
-          <SkillHtml />
-          <SkillGit />
-          <SkillVersel />
-          <SkillNext />
-          <SkillMongo />
-          <SkillJs />
-          <SkillTailwind />
-          <SkillVscode />
-          <SkillReact />
-          <SkillReact />
-          <SkillReact />
-          <SkillReact />
-          <SkillReact />
-        </div>
-      </section>
+{/* <section
+  id="skills"
+  className="py-24 px-6 md:px-12 lg:px-24"
+>
+  <div className="max-w-6xl mx-auto">
+
+    <div className="text-center mb-16">
+      <h1 className="uppercase tracking-[0.35em] text-gray-500 text-4xl font-bold">
+        Skills
+      </h1>
+
+      <h2 className="mt-6 text-4xl font-extrabold dark:text-white text-gray-900">
+        Technologies I Work With
+      </h2>
+
+      <p className="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-400 leading-relaxed">
+        My core frontend stack focuses on building modern, responsive and
+        accessible web applications using React, Next.js and Tailwind CSS.
+        Hover over each technology to view my proficiency.
+      </p>
+    </div>
+
+
+  </div>
+</section>  */}
+
+<section
+  id="skills"
+  className="py-24 px-6 md:px-12 lg:px-24"
+>
+  <div className="max-w-6xl mx-auto">
+
+    <div className="text-center mb-16">
+      <h1 className="uppercase tracking-[0.35em] text-gray-500 text-4xl font-bold">
+        Skills
+      </h1>
+
+      <h2 className="mt-6 text-4xl font-extrabold dark:text-white text-gray-900">
+        Technologies I Work With
+      </h2>
+
+      <p className="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-400 leading-relaxed">
+        My core frontend stack focuses on building modern, responsive and
+        accessible web applications using React, Next.js and Tailwind CSS.
+        Hover over each technology to view my proficiency.
+      </p>
+    </div>
+
+    <Skills />
+
+  </div>
+</section>
+
+
+
 
       <section
         id="project"
@@ -84,7 +98,7 @@ const page = () => {
        lg:py-20 lg:pt-[5rem]
       "
       >
-        <Projects />
+        {/* <Projects /> */}
       </section>
 
       <section
@@ -110,7 +124,7 @@ const page = () => {
         </div>
       </Link>
 
-      {/* footer   */}
+
       <Footer />
     </div>
   );
